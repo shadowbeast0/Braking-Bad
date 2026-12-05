@@ -48,8 +48,8 @@ Navigate treacherous terrains, manage your fuel, perform aerial stunts for bonus
 | Earth-Based | Exotic & Urban |
 |:---:|:---:|
 | ![Meadow](images/meadow.png)<br>_Meadow_ | ![Lunar](images/lunar.png)<br>_Lunar_ |
-| ![Desert](images/desert.png)<br>_Desert_ | ![Nightlife](images/martian.png)<br>_Martian_ |
-| ![Desert](images/tundra.png)<br>_Tundra_ | ![Nightlife](images/nightlife.png)<br>_Nightlife_ |
+| ![Desert](images/desert.png)<br>_Desert_ | ![Martian](images/martian.png)<br>_Martian_ |
+| ![Tundra](images/tundra.png)<br>_Tundra_ | ![Nightlife](images/nightlife.png)<br>_Nightlife_ |
 
 
 ## ⌨️ Controls
@@ -65,19 +65,29 @@ Navigate treacherous terrains, manage your fuel, perform aerial stunts for bonus
 
 ---
 
-## 🛠️ Installation & Build
+## 🕹️ Play on Windows
+
+1. Download [`Braking-Bad.zip`](https://github.com/shadowbeast0/Braking-Bad/raw/main/Braking-Bad.zip) (about 55 MB).
+2. Unzip it anywhere.
+3. Run `Braking-Bad/braking-bad.exe`.
+
+All the Qt and audio DLLs are included, so nothing else needs to be installed.
+
+---
+
+## 🛠️ Build from source
 
 ### Prerequisites
 * **C++ Compiler:** GCC/Clang/MSVC supporting C++17.
 * **Qt Framework:** Qt 6.x (Core, Gui, Widgets, Multimedia).
-* **Build System:** qmake or CMake.
+* **Build System:** qmake (or open `braking_bad.pro` in Qt Creator).
 
 ### Steps
 
 1.  **Clone the repo**
     ```sh
-    git clone [https://github.com/yourusername/braking-bad.git](https://github.com/yourusername/braking-bad.git)
-    cd braking-bad
+    git clone https://github.com/shadowbeast0/Braking-Bad.git
+    cd Braking-Bad
     ```
 
 2.  **Build using qmake**
@@ -89,7 +99,7 @@ Navigate treacherous terrains, manage your fuel, perform aerial stunts for bonus
 
 3.  **Run**
     ```sh
-    ./BrakingBad
+    ./driver        # driver.exe on Windows
     ```
 
 ---
